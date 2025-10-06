@@ -1,0 +1,9 @@
+{
+  "welcome": "Welcome to Haiwai Shop",
+  "home": {
+    "title": "Home Screen"
+  },
+  "product": {
+    "details": "Product Details"
+  }
+}
